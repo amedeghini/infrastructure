@@ -31,16 +31,16 @@ Install required tools:
     brew install jq
     brew install terragrunt
     brew install kubernetes-cli
+    brew install aws-iam-authenticator
     brew tap weaveworks/tap
     brew install weaveworks/tap/eksctl
-    brew install aws-iam-authenticator
 
 Install optional tools:
 
     brew install kubectx
     brew install tfenv
-    tfenv install 1.2.1
-    tfenv use 1.2.1
+    tfenv install 1.14.3
+    tfenv use 1.14.3
 
 
 ## Bootstrap

@@ -1,6 +1,6 @@
 #!/bin/sh
 
-set +e
+set -e
 
 KEYS_PATH=""
 ENVIRONMENT=""
@@ -43,6 +43,8 @@ if [[ -z $COLOUR ]]; then
 fi
 
 mkdir -p ${KEYS_PATH}
+
+set +e
 
 ssh-keygen -b 2048 -t ed25519 -N "" -f ${KEYS_PATH}/${ENVIRONMENT}-${COLOUR}-openvpn.pem
 ssh-keygen -b 2048 -t ed25519 -N "" -f ${KEYS_PATH}/${ENVIRONMENT}-${COLOUR}-bastion.pem
